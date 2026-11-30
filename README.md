@@ -188,10 +188,6 @@ run. It is still stored in plain text - it is not encrypted, and anyone with acc
 account can read it. Existing setups are migrated automatically the first time you launch, and the
 token is removed from the old instance config.
 
-## Support
-
-You can support the openshock dev team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
-
 ## Development
 
 The mod is built from a single source tree for every supported Minecraft version and both mod
@@ -325,3 +321,11 @@ vanilla renames (`ResourceLocation`/`Identifier`, the `fromNamespaceAndPath` fac
 NeoForge half of `Entrypoint.kt` covers the 1.21 API break (`TickEvent.ClientTickEvent` became
 `ClientTickEvent.Post`, `ConfigScreenHandler.ConfigScreenFactory` became `IConfigScreenFactory`,
 and `@Mod` gained its `dist` element).
+
+## Security
+
+Found a security vulnerability? **Please do not open a public issue.** Report it privately as described in the [OpenShock security policy](https://github.com/OpenShock/.github/blob/master/SECURITY.md).
+
+## Sponsor
+
+You can support the OpenShock dev team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
